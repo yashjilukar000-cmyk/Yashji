@@ -1,0 +1,6 @@
+{
+  "name": "AI Bharat",
+  "description": "All-in-one super app for India combining Desi AI Assistant, Study AI for students, and Hisab Expense Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
